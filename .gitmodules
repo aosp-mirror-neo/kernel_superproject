@@ -8,7 +8,7 @@
 	path = build/kernel
 	url = ../build
 [submodule "kernel/common"]
-	branch = android18-7.3
+	branch = android18-7.3-lts
 	path = common
 	url = ../common
 [submodule "kernel/common-modules/trusty"]
